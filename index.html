@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DiaPed | Early Foot-Risk Awareness</title>
+  <meta name="description" content="DiaPed is a biomedical design concept exploring earlier awareness of diabetic foot risk through a simple screening and support journey." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Main navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <div class="logo">Dia<span>Ped</span></div>
+      <nav aria-label="Main navigation">
+        <a href="#clinical-need">The need</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#demo">Interactive demo</a>
+        <a href="#why-fund">Why fund DiaPed</a>
+        <a href="#roadmap">Roadmap & team</a>
+      </nav>
+      <a href="#demo" class="nav-cta">Explore the demo <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <!-- Project introduction -->
+  <section class="hero">
+    <div class="container">
+      <span class="badge fade-up">BME 410 • Biomedical Systems Design</span>
+      <p class="hero-kicker fade-up delay-1">IZMIR UNIVERSITY OF ECONOMICS · FACULTY OF ENGINEERING</p>
+      <h1 class="fade-up delay-1">A small warning.<br /><span>A chance to act sooner.</span></h1>
+      <p class="fade-up delay-2">
+        DiaPed explores a simple way to notice changing foot temperature earlier and support a safer daily foot-care routine for people living with diabetes.
+      </p>
+      <a href="#demo" class="btn-primary fade-up delay-3">Explore the interactive demo</a>
+      <div class="hero-stats fade-up delay-3" aria-label="The global diabetes and foot-health context">
+        <div><strong>589M</strong><span>adults living with diabetes</span></div>
+        <div><strong>252M</strong><span>adults living with undiagnosed diabetes</span></div>
+        <div><strong>Every 30 sec</strong><span>a lower limb is lost to diabetes worldwide</span></div>
+        <div><strong>4 in 5</strong><span>adults with diabetes live in low- and middle-income countries</span></div>
+      </div>
+      <p class="hero-note">Global estimates: <a href="https://idf.org/about-diabetes/facts-figures/" target="_blank" rel="noreferrer">IDF Diabetes Atlas (2025)</a> and <a href="https://idf.org/about-diabetes/complications/" target="_blank" rel="noreferrer">IDF Complications (updated 2026)</a>.</p>
+      <p class="hero-note">Academic design concept only. DiaPed is not a validated medical device and is not intended for diagnosis or treatment.</p>
+    </div>
+  </section>
+
+  <!-- Clinical need -->
+  <section id="clinical-need" class="section">
+    <div class="container">
+      <p class="section-eyebrow">01 / THE NEED</p>
+      <h2>Foot injuries can go unnoticed</h2>
+      <p class="section-desc">
+        Diabetes-related nerve damage can reduce sensation. A small blister, pressure spot or wound may not be felt until it becomes harder to manage.
+      </p>
+
+      <div class="clinical-compare">
+        <article class="clinical-note">
+          <span class="note-index">THE CHALLENGE</span>
+          <h3>Early changes are easy to miss</h3>
+          <p>Reduced sensation can make changes in the feet difficult to notice. Earlier awareness may create more time to seek professional advice.</p>
+        </article>
+        <article class="clinical-note">
+          <span class="note-index">THE OPPORTUNITY</span>
+          <h3>Bring awareness into a daily routine</h3>
+          <p>Foot checks can be difficult to do consistently. DiaPed explores a guided, repeatable experience that makes changes easier to see and discuss.</p>
+        </article>
+        <article class="clinical-note clinical-note-accent">
+          <span class="note-index">THE PROJECT</span>
+          <h3>Notice. Understand. Take the next step.</h3>
+          <p>DiaPed pairs a simple foot-temperature check with clear, cautious guidance. It is designed to support awareness, not replace a healthcare professional.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="how-it-works" class="section bg-soft">
+    <div class="container">
+      <p class="section-eyebrow">02 / A SIMPLE TWO-STEP EXPERIENCE</p>
+      <h2>Designed around a short daily check-in</h2>
+      <p class="section-desc">A seated, two-step concept: first notice temperature differences, then receive guidance on what to do next.</p>
+
+      <div class="grid-2">
+        <div class="card hover-lift phase-card">
+          <div class="step-num">STEP 1 • ABOUT 30 SECONDS</div>
+          <h3>Check both feet</h3>
+          <p>
+            The user places both bare feet on a soft, removable pad. DiaPed compares matching areas on the left and right foot to highlight changes worth noticing.
+          </p>
+          <span class="phase-footnote">NOTICE A CHANGE</span>
+        </div>
+
+        <div class="card hover-lift phase-card">
+          <div class="step-num">STEP 2 • GUIDED NEXT STEP</div>
+          <h3>See a clear, cautious response</h3>
+          <p>
+            If a meaningful difference appears, the experience recommends rest and a repeat check or professional advice. Any light-based support remains a research concept that requires further testing.
+          </p>
+          <span class="phase-footnote">SUPPORT A SAFER DECISION</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive classroom simulator -->
+  <section id="demo" class="section simulator-section">
+    <div class="container">
+      <p class="section-eyebrow">03 / INTERACTIVE DEMO</p>
+      <h2>Explore the foot map</h2>
+      <p class="section-desc simulator-caption">Choose a scenario <span>·</span> select a zone <span>·</span> see what changes</p>
+
+      <div class="scenario-bar" aria-label="Clinical scenarios">
+        <button class="scenario-btn active" data-mode="normal" title="ΔT < 1.5°C" aria-label="Routine scenario, ΔT below 1.5°C">Routine</button>
+        <button class="scenario-btn" data-mode="warning" title="ΔT 1.5–2.1°C" aria-label="Monitor scenario, ΔT between 1.5 and 2.1°C">Monitor</button>
+        <button class="scenario-btn" data-mode="danger" title="Two days at ΔT ≥ 2.2°C" aria-label="High-risk scenario, two days at ΔT 2.2°C or above">High risk</button>
+      </div>
+
+      <div class="demo-layout">
+        <div class="card demo-box">
+          <div class="box-header">
+            <h3><span class="device-live-dot"></span> Foot scan</h3>
+            <span id="layerStatus" class="tag tag-blue">PAD ACTIVE</span>
+          </div>
+
+          <div class="map-toolbar">
+            <div class="legend-bar" aria-label="Temperature difference levels">
+              <span><i class="dot dot-green"></i> Normal</span>
+              <span><i class="dot dot-yellow"></i> Monitor</span>
+              <span><i class="dot dot-red"></i> High risk</span>
+            </div>
+            <div class="map-mode-switch" role="group" aria-label="Foot map view">
+              <button type="button" class="map-mode-btn active" data-map-mode="asymmetry" aria-pressed="true">ΔT</button>
+              <button type="button" class="map-mode-btn" data-map-mode="temperature" aria-pressed="false">°C</button>
+            </div>
+          </div>
+
+          <div class="feet-visual-stage" id="feetContainer">
+            <div class="pad-overlay" aria-hidden="true"></div>
+            <div class="scan-beam" id="scanBeam"></div>
+            <div class="velcro-cover-badge" id="velcroBadge">REMOVABLE SCAN PAD</div>
+
+            <div class="foot-unit">
+              <h4>LEFT <span>SOLE</span></h4>
+              <svg viewBox="0 0 180 340" class="foot-svg" id="leftFootSvg" role="group" aria-label="Left foot temperature zones">
+                <g class="foot-region" data-foot="left" data-zone="0">
+                  <ellipse cx="126" cy="44" rx="22" ry="30" />
+                  <text x="126" y="42" class="z-label">Big toe</text>
+                  <text x="126" y="56" class="z-temp" id="left-temp-0">31.2°</text>
+                </g>
+                <g class="foot-region" data-foot="left" data-zone="1">
+                  <path d="M 38 68 Q 68 38 98 58 L 94 94 L 34 94 Z" />
+                  <text x="66" y="72" class="z-label">Toes</text>
+                  <text x="66" y="86" class="z-temp" id="left-temp-1">30.8°</text>
+                </g>
+                <g class="foot-region" data-foot="left" data-zone="2">
+                  <path d="M 96 100 L 148 100 Q 154 135 144 166 L 96 166 Z" />
+                  <text x="122" y="130" class="z-label">Inner forefoot</text>
+                  <text x="122" y="145" class="z-temp" id="left-temp-2">31.5°</text>
+                </g>
+                <g class="foot-region" data-foot="left" data-zone="3">
+                  <path d="M 32 100 L 90 100 L 90 166 L 38 166 Q 28 135 32 100 Z" />
+                  <text x="61" y="130" class="z-label">Outer forefoot</text>
+                  <text x="61" y="145" class="z-temp" id="left-temp-3">31.1°</text>
+                </g>
+                <g class="foot-region" data-foot="left" data-zone="4">
+                  <path d="M 40 172 L 138 172 Q 124 212 132 248 L 46 248 Q 36 210 40 172 Z" />
+                  <text x="88" y="206" class="z-label">Midfoot</text>
+                  <text x="88" y="221" class="z-temp" id="left-temp-4">30.6°</text>
+                </g>
+                <g class="foot-region" data-foot="left" data-zone="5">
+                  <path d="M 48 254 L 130 254 Q 134 322 89 322 Q 44 322 48 254 Z" />
+                  <text x="89" y="284" class="z-label">Heel</text>
+                  <text x="89" y="299" class="z-temp" id="left-temp-5">30.9°</text>
+                </g>
+              </svg>
+            </div>
+
+            <div class="foot-unit">
+              <h4>RIGHT <span>SOLE</span></h4>
+              <svg viewBox="0 0 180 340" class="foot-svg" id="rightFootSvg" role="group" aria-label="Right foot temperature zones">
+                <g class="foot-region" data-foot="right" data-zone="0">
+                  <ellipse cx="54" cy="44" rx="22" ry="30" />
+                  <text x="54" y="42" class="z-label">Big toe</text>
+                  <text x="54" y="56" class="z-temp" id="right-temp-0">31.4°</text>
+                </g>
+                <g class="foot-region" data-foot="right" data-zone="1">
+                  <path d="M 82 58 Q 112 38 142 68 L 146 94 L 86 94 Z" />
+                  <text x="114" y="72" class="z-label">Toes</text>
+                  <text x="114" y="86" class="z-temp" id="right-temp-1">30.9°</text>
+                </g>
+                <g class="foot-region" data-foot="right" data-zone="2">
+                  <path d="M 32 100 L 84 100 L 84 166 L 36 166 Q 26 135 32 100 Z" />
+                  <text x="58" y="130" class="z-label">Inner forefoot</text>
+                  <text x="58" y="145" class="z-temp" id="right-temp-2">31.2°</text>
+                </g>
+                <g class="foot-region" data-foot="right" data-zone="3">
+                  <path d="M 90 100 L 148 100 Q 152 135 142 166 L 90 166 Z" />
+                  <text x="119" y="130" class="z-label">Outer forefoot</text>
+                  <text x="119" y="145" class="z-temp" id="right-temp-3">31.0°</text>
+                </g>
+                <g class="foot-region" data-foot="right" data-zone="4">
+                  <path d="M 42 172 L 140 172 Q 144 210 134 248 L 48 248 Q 56 212 42 172 Z" />
+                  <text x="91" y="206" class="z-label">Midfoot</text>
+                  <text x="91" y="221" class="z-temp" id="right-temp-4">30.8°</text>
+                </g>
+                <g class="foot-region" data-foot="right" data-zone="5">
+                  <path d="M 50 254 L 132 254 Q 136 322 91 322 Q 46 322 50 254 Z" />
+                  <text x="91" y="284" class="z-label">Heel</text>
+                  <text x="91" y="299" class="z-temp" id="right-temp-5">31.3°</text>
+                </g>
+              </svg>
+            </div>
+          </div>
+
+          <div class="therapy-controls">
+            <button id="togglePadBtn" class="btn-secondary">
+              <span class="pad-action-icon" aria-hidden="true">↗</span><span id="padButtonText">Lift pad · reveal glass</span>
+            </button>
+
+            <div id="glassControls" class="glass-panel">
+              <div class="sensor-row">
+                <label class="switch-label">
+                  <input type="checkbox" id="footPressureCheck" />
+                  <span>Foot contact <small>pressure lock</small></span>
+                </label>
+                  <span id="glassTempBadge" class="tag tag-green">Surface: <strong id="glassTempValue">34.2°C</strong> · <span id="glassTempCondition">within limit</span></span>
+              </div>
+
+                <label class="temperature-control" for="glassTempRange">
+                  <span>Surface temperature</span>
+                  <input type="range" id="glassTempRange" min="30" max="43" step="0.1" value="34.2" aria-label="Simulated surface temperature" />
+                  <output id="glassTempOutput" for="glassTempRange">34.2°C</output>
+                </label>
+
+              <div class="therapy-status-box">
+                <div id="ledIndicator" class="led-off">
+                  <span class="status-dot"></span>
+                  <span id="ledStatusText">Light support off · awaiting contact</span>
+                </div>
+                <div class="timer-display">Time left: <strong id="timerText">200</strong> s</div>
+              </div>
+
+              <div class="progress-track">
+                <div class="progress-fill" id="therapyProgress"></div>
+              </div>
+              <div class="dose-row"><span>Session progress</span><strong id="doseValue">0.00 / 6.00 J/cm²</strong></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card mobile-preview">
+          <div class="phone-top">
+            <span>LIVE STATUS</span>
+            <span class="ble-badge"><i class="ble-pulse"></i> BLE 5.0</span>
+          </div>
+
+          <div id="riskBanner" class="risk-banner risk-normal">
+            <strong id="riskTitle">Routine · normal</strong>
+            <p id="riskMessage">ΔT < 1.5°C · routine support may be considered</p>
+          </div>
+
+          <div class="metrics-list">
+            <div class="metric-item">
+              <span>MAX ΔT</span>
+              <strong id="maxDiffValue">0.4 °C</strong>
+            </div>
+            <div class="metric-item">
+              <span>HOTSPOT</span>
+              <strong id="hotspotZone">Yok</strong>
+            </div>
+            <div class="metric-item">
+              <span>LIGHT SUPPORT</span>
+              <strong id="therapyPermission">Available · 200 s</strong>
+            </div>
+            <label class="day-confirmation" for="previousDayCheck">
+              <input type="checkbox" id="previousDayCheck" />
+              <span>Threshold was also reached yesterday</span>
+            </label>
+          </div>
+
+          <div class="inspector-box">
+            <div class="inspector-header">
+              <span>SELECTED ZONE</span>
+              <strong id="selectedZoneTitle">Inner forefoot</strong>
+            </div>
+            <div class="inspector-temps">
+              <span>Left <strong id="inspLeftTemp">31.5°C</strong></span>
+              <span>Right <strong id="inspRightTemp">31.2°C</strong></span>
+              <span>ΔT <strong id="inspDiffTemp">0.3°C</strong></span>
+            </div>
+            <div class="inspector-actions">
+              <button type="button" id="heatLeftBtn" class="btn-mini"><span aria-hidden="true">＋</span> Heat left <small>+1.2°</small></button>
+              <button type="button" id="heatRightBtn" class="btn-mini"><span aria-hidden="true">＋</span> Heat right <small>+1.2°</small></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Funding case -->
+  <section id="why-fund" class="section engineering-section">
+    <div class="container">
+      <p class="section-eyebrow">04 / THE CASE FOR SUPPORT</p>
+      <h2>Help turn an early idea into a testable prototype</h2>
+      <p class="section-desc">Support will move DiaPed beyond the concept stage and give the team the time and resources to build, evaluate and improve it responsibly.</p>
+      <div class="funding-grid">
+        <article class="funding-step"><span>01</span><h3>Build the demonstrator</h3><p>Create a working model that makes the two-step experience tangible.</p></article>
+        <article class="funding-step"><span>02</span><h3>Check that measurements hold up</h3><p>Compare repeated readings and document where the system performs well—and where it needs improvement.</p></article>
+        <article class="funding-step"><span>03</span><h3>Review safety and usability</h3><p>Gather expert feedback, refine safeguards and make the experience clearer for everyday use.</p></article>
+        <article class="funding-step funding-outcome"><span>THE OUTCOME</span><h3>A stronger next-stage proposal</h3><p>A working demonstrator, an evaluation summary and a practical plan for future research.</p></article>
+      </div>
+      <p class="funding-note">The requested support is for prototype development and evaluation. It does not fund or imply clinical deployment.</p>
+    </div>
+  </section>
+
+  <section id="roadmap" class="section bg-soft">
+    <div class="container">
+      <p class="section-eyebrow">05 / SIX-MONTH ROADMAP</p>
+      <h2>A focused path from concept to evaluation</h2>
+      <div class="workplan-grid">
+        <article class="workplan-item"><span>MONTH 1</span><h3>Listen and define</h3><p>Clarify user needs, project scope and success measures.</p></article>
+        <article class="workplan-item"><span>MONTH 2</span><h3>Design the experience</h3><p>Shape the device and the step-by-step user journey.</p></article>
+        <article class="workplan-item"><span>MONTH 3</span><h3>Build the first model</h3><p>Bring the core sensing and feedback experience together.</p></article>
+        <article class="workplan-item"><span>MONTH 4</span><h3>Test and learn</h3><p>Check repeatability, reliability and ease of use.</p></article>
+        <article class="workplan-item"><span>MONTH 5</span><h3>Improve the prototype</h3><p>Use evaluation findings to refine the model and safeguards.</p></article>
+        <article class="workplan-item"><span>MONTH 6</span><h3>Share the next step</h3><p>Present results, costs and a responsible plan for further research.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Project team -->
+  <footer id="team" class="footer">
+    <div class="container">
+      <p class="section-eyebrow">06 / PROJECT TEAM</p>
+      <h3>Built across disciplines</h3>
+      <p>Biomedical Systems Design Laboratory · Faculty of Engineering · Izmir University of Economics</p>
+      <div class="team-list">
+        <span><strong>Mehmet Şakir Şeker</strong> — Project Coordinator · Embedded Systems & Mobile Software</span>
+        <span><strong>Busenaz Kavak</strong> — Mechanical Design & Hardware Integration</span>
+        <span><strong>Bahar Albayraktaroğlu</strong> — Clinical Needs, Biosafety & Regulatory Planning</span>
+      </div>
+      <p class="footer-disclaimer">DiaPed is an academic design concept. It does not diagnose, treat or replace professional medical advice.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
