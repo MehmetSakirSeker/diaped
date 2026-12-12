@@ -1090,3 +1090,26 @@ nav a:hover { color: var(--primary-dark); }
   .funding-step h3 { margin: 8px 0 5px; }
   .funding-step p { max-width: none; }
 }
+
+@media (max-width: 760px) {
+  .demo-layout { grid-template-columns: minmax(0, 1fr); }
+  .demo-box, .mobile-preview { min-width: 0; }
+  .map-toolbar { flex-wrap: wrap; align-items: center; }
+  .legend-bar { flex: 1 1 180px; }
+  .feet-visual-stage {
+    width: 100%;
+    min-width: 0;
+    min-height: 355px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 50px 5px 13px;
+    gap: 2px;
+  }
+  .foot-unit { min-width: 0; }
+  .foot-svg { width: 100%; max-width: min(43vw, 195px); }
+}
+
+@media (max-width: 420px) {
+  .feet-visual-stage { min-height: 325px; }
+  .scenario-bar { width: 100%; }
+  .scenario-btn { flex: 1 1 0; min-width: 0; padding-right: 8px; padding-left: 8px; }
+}
