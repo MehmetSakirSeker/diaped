@@ -79,8 +79,10 @@ function updateDashboard() {
       maxZoneIndex = index;
     }
 
-    document.getElementById(`left-temp-${index}`).textContent = `${leftValue.toFixed(1)}°`;
-    document.getElementById(`right-temp-${index}`).textContent = `${rightValue.toFixed(1)}°`;
+    const leftDisplayValue = displayMode === "asymmetry" ? difference : leftValue;
+    const rightDisplayValue = displayMode === "asymmetry" ? difference : rightValue;
+    document.getElementById(`left-temp-${index}`).textContent = `${leftDisplayValue.toFixed(1)}°`;
+    document.getElementById(`right-temp-${index}`).textContent = `${rightDisplayValue.toFixed(1)}°`;
 
     document.querySelectorAll(`.foot-region[data-zone="${index}"]`).forEach((region) => {
       region.classList.remove("warn", "high", "selected", "thermal-cool", "thermal-mild", "thermal-warm", "thermal-hot");
