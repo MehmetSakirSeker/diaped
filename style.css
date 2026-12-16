@@ -885,6 +885,11 @@ nav a:hover { color: var(--primary-dark); }
 .team-list span { padding: 13px 0; border-top: 1px solid var(--border); color: #50697a; font-size: .87rem; }
 .team-list strong { color: var(--text); }
 .footer-disclaimer { margin-top: 22px !important; padding-top: 16px; border-top: 1px solid var(--border); font-size: .78rem !important; }
+.website-qr { display: grid; justify-items: center; gap: 8px; margin-top: 28px; padding-top: 22px; border-top: 1px solid var(--border); text-align: center; }
+.website-qr h3 { margin: 0; font-size: 1.1rem; }
+.website-qr a { display: block; padding: 8px; background: #fff; border: 1px solid var(--border); border-radius: 8px; }
+.website-qr img { display: block; width: min(180px, 45vw); height: auto; }
+.website-qr p { color: var(--muted); font-size: .85rem; }
 
 .reveal-on-scroll { opacity: 0; transform: translateY(18px); transition: opacity .65s ease, transform .65s ease; }
 .reveal-on-scroll.is-visible { opacity: 1; transform: translateY(0); }
